@@ -85,14 +85,14 @@ seo:
 <h2 class="research-section">Working Papers</h2>
 
 <div class="paper">
-  <div class="paper-title"><a href="/research/epc-pd-6.pdf">Housing Energy Efficiency over the Life Cycle</a></div>
+  <div class="paper-title"><a href="/research/epc-pd-6.pdf">Housing Energy Efficiency over the Lifecycle</a></div>
   <div class="paper-authors">With <a href="https://sites.google.com/site/eglejakucionyte/">Egle Jakucionyte</a> and <a href="https://sites.google.com/site/eswapnilsingh/">Swapnil Singh</a></div>
-  <div class="paper-venue">October 2026</div>
+  <div class="paper-venue">December 2026</div>
   <div class="paper-links">
     <a class="pill" href="/research/epc-pd-6.pdf">paper</a>
     <button class="pill pill-abstract" type="button" aria-expanded="false">abstract</button>
   </div>
-  <div class="paper-abstract" hidden>We document that older homeowners in England live in less energy-efficient homes. Two channels could explain this. Through the <em>horizon channel</em>, older owners have fewer years to collect the return on a renovation, so they invest less. Through the <em>purchase window</em>, efficiency is bought with the home. As mobility declines with age, older owners have fewer chances to acquire efficiency cheaply. We estimate a lifecycle model of housing, mobility, and renovation on English data. The age gradient comes from the purchase window, not the horizon channel. Efficiency wears off within a few years, so the payoff horizon hardly varies with age, while older owners buy less often. Hence renovation subsidies narrow the age gap, whereas point-of-sale standards widen it.</div>
+  <div class="paper-abstract" hidden>We document that older homeowners in England live in less energy efficient homes. Two channels could explain this. Through the <em>horizon channel</em>, older owners have fewer years to collect the return on a renovation, so they invest less. Through the <em>purchase window</em> channel, efficiency is bought with the home. As mobility declines with age, older owners have fewer chances to acquire efficiency cheaply. We estimate a lifecycle model of housing, mobility, and renovation on English data. The age gradient comes from the purchase window, not the horizon channel. Efficiency wears off within a few years, so the payoff horizon hardly varies with age, while older owners buy less often. Hence renovation subsidies narrow the age gap, whereas point-of-sale standards widen it.</div>
 </div>
 
 <div class="paper">
